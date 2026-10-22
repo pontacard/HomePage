@@ -204,11 +204,15 @@ footer {
 
 /* Style for the thumbnail image */
 .publication-thumbnail {
-    width: 220px;         /* Fixed width for thumbnails */
-    height: 200px;        /* Fixed height to make them square *    object-fit: cover;   /* Crop image to fit the square area */
-    border-radius: 5px;   /* Slightly rounded corners for aesthetics */
-    flex-shrink: 0;       /* Prevent the thumbnail from shrinking when space is limited */
-    box-shadow: 0 2px 4px rgba(0,0,0,0.1); /* Subtle shadow for depth */
+    width: 220px;              /* 固定幅 */
+    height: 200px;             /* 固定高さ */
+    object-fit: contain;       /* 元の縦横比を保ちつつ枠内に収める */
+    object-position: center;   /* 画像を中央に配置 */
+    display: block;            /* 余白を防ぐ */
+    border-radius: 5px;        /* 角を少し丸く */
+    flex-shrink: 1;            /* 必要なら縮む */
+    background-color: #f7f7f7; /* 余白部分の背景 */
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1); /* 影 */
 }
 
 /* Style for the text content next to the thumbnail */
